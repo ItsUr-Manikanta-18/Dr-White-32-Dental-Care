@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Link Example</title>
+    <style>
+        #whatsapp-icon {
+            position: fixed; /* Fix the position on the screen */
+            bottom: 20px; /* Distance from the bottom */
+            left: 20px; /* Distance from the left side */
+            font-size: 24px; /* Adjust based on your preference or the size of your icon */
+            background-color: #25D366; /* WhatsApp brand color */
+            color: white; /* Icon color */
+            padding: 10px; /* Padding around the icon */
+            border-radius: 50%; /* Circular shape */
+            text-decoration: none; /* Remove underline from the link */
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.3); /* Optional: adds shadow for better visibility */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 50px; /* Set a fixed width */
+            height: 50px; /* And height for the circle */
+        }
+        .image{
+            height:60px;
+            width:auto;
+        }
+        #whatsapp-icon:hover {
+            background-color: #20B45B; /* Slightly darker green on hover for visual feedback */
+        }
+    </style>
+</head>
+<body>
+
+<a href="https://wa.me/9390683967" target="_blank" id="whatsapp-icon">
+    <!-- Replace the emoji with an img tag or an icon from a library like FontAwesome if preferred -->
+    <img class="image" src="WhatsApp_icon.png">
+</a>
+
+</body>
+</html>

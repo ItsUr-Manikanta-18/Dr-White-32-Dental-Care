@@ -1,0 +1,159 @@
+.clinic_name{
+    justify-content: center;
+    padding-top: 11%;
+}
+.header{
+    height:100px;
+    
+    color:white;
+    font-family: serif;
+    font-weight: bolder;
+    /* padding-top: 50%; */
+    align-items: center;
+    justify-content: center;
+    font-weight: bolder;
+    
+}
+.title{
+    background-color: #2d2bb0;
+    color:white;
+}
+.provide{
+    text-align: center;
+    font-family: serif;
+    font-size: medium;
+    font-weight: bolder;
+    font-size: 20px;
+    margin-bottom: 0%;
+    margin-top: 10%;
+}
+.services{
+    color: blue;
+    text-align: center;
+    font-family: serif;
+}
+.pic{
+    border: 1px;
+    border-color: black;
+    border-style: solid;
+}
+.photo{
+    height:150px;
+    background-color: aqua;
+}
+.card2{
+    padding-bottom: 12px;
+}
+.whyus{
+    text-align: center;
+    font-weight: bold;
+    font-family: serif;
+}
+.reasons{
+    color:blue;
+    font-weight:100;
+    font-family: serif;
+}
+.map_text{
+
+    text-align: center;
+    font-family: serif;
+    font-weight:bold;
+}
+.contact{
+    text-align: center;
+    font-family: serif;
+    font-weight: 200;
+    background-color: black;
+    color: white;
+}
+.map-container {
+    width: 100%; /* Adjust the width as necessary */
+    height: 400px; /* Adjust the height as necessary */
+    position: relative; /* Needed for proper positioning */
+}
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none; /* Optional: removes the iframe border */
+}
+.map{
+    
+    filter: invert(100%);
+}
+.contact2{
+    padding-top:10px;
+    font-size:medium;
+    font-weight: bold;
+    padding-bottom: 0px;;
+}
+.name{
+    color: rgb(62, 62, 212);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#whatsapp-icon {
+    position: fixed; /* Fix the position on the screen */
+    bottom: 20px; /* Distance from the bottom */
+    left: 20px; /* Distance from the left side */
+    background-color: transparent; /* No background color */
+    border: none; /* No border */
+    cursor: pointer;
+    text-decoration: none; /* Remove underline from the link */
+    display: inline-flex;
+    align-items: center;
+}
+
+#whatsapp-icon img {
+    width: 50px; /* Set width for the icon */
+    height: auto; /* Maintain aspect ratio */
+}
+
+#whatsapp-icon:hover .tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+.tooltip {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -60px; /* Adjust to ensure the tooltip is centered */
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.tooltip::after {
+    content: "";
+    position: absolute;
+    top: 100%; /* At the bottom of the tooltip */
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black transparent transparent transparent; /* Arrow effect */
+}
+.about_hsptl{
+    text-align: center;
+    font-family: serif;
+    font-weight:bold;
+}
+
+/* Responsive adjustments */
+@media screen and (min-width: 768px) {
+    #whatsapp-icon img {
+        width: 90px; /* Slightly smaller on smaller screens */
+    }
+
+    .tooltip {
+        margin-left: -50px; /* Adjust tooltip positioning for smaller icon */
+    }
+}
